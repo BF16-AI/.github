@@ -30,7 +30,7 @@ Smart router aliases: `bf16/auto`, `bf16/auto:fast`, `bf16/auto:coding`, `bf16/a
 
 - **CLI & Dev Tools**: [`bf16ai`](https://github.com/BF16-AI/bf16) ([Homebrew](https://github.com/BF16-AI/homebrew-tap)) · [`bf16-mcp-server`](https://github.com/BF16-AI/bf16-mcp-server) · [`bf16-vscode`](https://open-vsx.org/extension/bf16-ai/bf16-ai) · [`create-bf16`](https://github.com/BF16-AI/create-bf16) · [`openai-proxy-tester`](https://github.com/BF16-AI/openai-proxy-tester)
 - **SDKs**: [Python](https://pypi.org/project/bf16ai/) · [TypeScript / Vercel AI SDK](https://www.npmjs.com/package/bf16-ai-sdk-provider) · [Rust](https://crates.io/crates/bf16) · [Go](https://github.com/BF16-AI/bf16-go) · [Ruby](https://rubygems.org/gems/bf16) · [PHP](https://packagist.org/packages/bf16/sdk) · [Deno / JSR](https://jsr.io/@bf16/sdk) · [Swift](https://github.com/BF16-AI/bf16-swift) · [.NET](https://github.com/BF16-AI/bf16-dotnet)
-- **Framework Integrations**: [LangChain](https://pypi.org/project/langchain-bf16/) · [LlamaIndex](https://pypi.org/project/llama-index-llms-bf16/) · [Inspect AI](https://pypi.org/project/inspect-bf16/) · [Datasette LLM](https://pypi.org/project/llm-bf16/) · [n8n](https://www.npmjs.com/package/n8n-nodes-bf16) · [SillyTavern](https://github.com/BF16-AI/bf16-sillytavern-extension)
+- **Framework Integrations**: [LangChain](https://pypi.org/project/langchain-bf16/) · [LlamaIndex](https://pypi.org/project/llama-index-llms-bf16/) · [Inspect AI](https://github.com/BF16-AI/inspect-bf16) · [Datasette LLM](https://github.com/BF16-AI/llm-bf16) · [n8n](https://www.npmjs.com/package/n8n-nodes-bf16) · [SillyTavern](https://github.com/BF16-AI/bf16-sillytavern-extension)
 
 ## Projects Supporting bf16.ai
 
